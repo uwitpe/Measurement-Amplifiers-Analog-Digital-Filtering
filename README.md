@@ -17,3 +17,10 @@ Engineering Measurement and Signal Processing for mechanical engineering student
 The 11 sections (13–23) connect operational amplifiers, feedback and gain, active analog filters, differential and instrumentation amplifiers, numerical and recursive filtering, IIR/ARMA/Butterworth design, and the complete measurement chain. The lecture includes guided practice pauses.
 
 R2.1 Cedar edition — December 26, 2026.
+
+### Standalone lecture notes V4 (28 December 2026)
+
+- [Download Lecture 3 textbook (PDF, 113 pages)](https://github.com/uwitpe/Measurement-Amplifiers-Analog-Digital-Filtering/releases/download/part-ii-r2.1/Lecture_3_Amplifiers_Analog_Digital_Filtering_Standalone_V4.pdf)
+- [Download examination formula and design tools (PDF, 4 pages)](https://github.com/uwitpe/Measurement-Amplifiers-Analog-Digital-Filtering/releases/download/part-ii-r2.1/Lecture_3_Formula_and_Design_Tools_V4.pdf)
+
+The outcome-based notes are independent of the video. They include 22 paired lessons with formula application, engineering design, worked calculations, component or equipment selection, and reflection figures. The solved exam-style problems are for practice. The original MP4 and optional HTML player remain unchanged.
